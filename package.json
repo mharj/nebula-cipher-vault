@@ -26,9 +26,9 @@
   },
   "homepage": "https://github.com/mharj/nebula-cipher-vault#readme",
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
+    "@biomejs/biome": "2.6.9",
     "@types/express": "^5.0.6",
-    "@types/node": "^25.9.9",
+    "@types/node": "^25.9.12",
     "cross-env": "^10.1.0",
     "nodemon": "^3.1.14",
     "tsx": "^4.23.15",
