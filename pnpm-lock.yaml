@@ -167,11 +167,11 @@ importers:
   .:
     dependencies:
       '@avanio/variable-util':
-        specifier: ^1.5.0
-        version: 1.5.0(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))
+        specifier: ^1.5.1
+        version: 1.5.1(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))
       '@avanio/variable-util-node':
         specifier: ^1.5.0
-        version: 1.5.0(@avanio/variable-util@1.5.0(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2)))(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))(dotenv@17.4.2)
+        version: 1.5.0(@avanio/variable-util@1.5.1(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2)))(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))(dotenv@17.4.2)
       '@luolapeikko/logger-type':
         specifier: ^0.1.0
         version: 0.1.0
@@ -233,8 +233,8 @@ packages:
       '@luolapeikko/result-option': '>= 1.0.0'
       dotenv: '>= 16.0.0'
 
-  '@avanio/variable-util@1.5.0':
-    resolution: {integrity: sha512-9fF6XPcCncxOSMO4DCxY6v5ggBR9LaNNNeig1jstWRiIB8yzbBjSS/H8FtaiLV+UgYD9rKBIR3a4cF6HMvh68Q==}
+  '@avanio/variable-util@1.5.1':
+    resolution: {integrity: sha512-VVJN6W9Ldy3jN7FgqyzSdOIEIywhw3rxSYSBAH4j7ItPQSSa/HWAQGSR7T7kHD3pWDUITezqU7mjMvo/hbbCaQ==}
     peerDependencies:
       '@luolapeikko/core-ts-type': '>= 0.0.8'
       '@luolapeikko/logger-type': '>= 0.1.0'
@@ -1190,15 +1190,15 @@ packages:
 
 snapshots:
 
-  '@avanio/variable-util-node@1.5.0(@avanio/variable-util@1.5.0(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2)))(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))(dotenv@17.4.2)':
+  '@avanio/variable-util-node@1.5.0(@avanio/variable-util@1.5.1(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2)))(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))(dotenv@17.4.2)':
     dependencies:
-      '@avanio/variable-util': 1.5.0(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))
+      '@avanio/variable-util': 1.5.1(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))
       '@luolapeikko/core-ts-type': 0.0.8
       '@luolapeikko/logger-type': 0.1.0
       '@luolapeikko/result-option': 2.4.0(core-result@0.0.2)
       dotenv: 17.4.2
 
-  '@avanio/variable-util@1.5.0(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))':
+  '@avanio/variable-util@1.5.1(@luolapeikko/core-ts-type@0.0.8)(@luolapeikko/logger-type@0.1.0)(@luolapeikko/result-option@2.4.0(core-result@0.0.2))':
     dependencies:
       '@luolapeikko/core-ts-type': 0.0.8
       '@luolapeikko/logger-type': 0.1.0

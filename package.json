@@ -35,7 +35,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@avanio/variable-util": "^1.5.0",
+    "@avanio/variable-util": "^1.5.1",
     "@avanio/variable-util-node": "^1.5.0",
     "@luolapeikko/logger-type": "^0.1.0",
     "@luolapeikko/result-option": "^2.4.0",
